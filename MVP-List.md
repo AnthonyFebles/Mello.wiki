@@ -1,7 +1,5 @@
 # MVP List
 
-Mello, a Trello clone, is a web-based, kanban-style, list-making application with a relaxing twist on the original.
-
 ## 1. New account creation, log in, log out, and guest/demo login
 
 * Users can sign up, log in, and log out.
