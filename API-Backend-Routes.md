@@ -57,6 +57,7 @@ A User should be able to Sign Up for Mello without any crashes or bugs.
 `DELETE: api/boards/:boardId`
 
 - Successful Response (200)
+- Error Response: Board not Found (404)
 
 # Lists
 
@@ -151,3 +152,4 @@ Logged in User can Delete the comment in a card (Delete)
 `DELETE api/comments/:commentId`
 
 - Successful Response (200)
+- Error Response: Comment not Found (404)
