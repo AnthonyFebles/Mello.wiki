@@ -1,6 +1,6 @@
 # Mello
 
-By [Anthony Febles](https://github.com/AnthonyFebles), [James Ko](https://github.com/PorkyJames), [Rodrick Zolicoffer](https://github.com/RodrickCode97), [Jacob Stodtmeister](https://github.com/Stodtmeister)
+By [Anthony Febles](https://github.com/AnthonyFebles)
 
 
 Mello, a Trello clone, is a web-based, kanban-style, list-making application with a relaxing twist on the original. Manage projects, organize tasks, and build team collaboration--all in one place.
