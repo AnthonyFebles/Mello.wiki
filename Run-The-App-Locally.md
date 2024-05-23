@@ -8,7 +8,8 @@
 
 * On the Root directory run these commands to set up the right Python3 environment for the backend :
    * pipenv install -r requirements.txt
-   * flask db upgrade && flask db seed all
+   * Go to the App directory
+   * flask db upgrade && flask seed all
 
 * Start the backend by using the command : 
    * "flask run" or "run flask run" if you're not currently in the python environment made earlier
